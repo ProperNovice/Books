@@ -8,7 +8,7 @@ public enum Credentials {
 	PAGE_START(19),
 	PAGE_END(1233),
 
-	DAY_CURRENT(1),
+	DAY_CURRENT(27),
 
 	;
 
