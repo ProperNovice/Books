@@ -60,7 +60,7 @@ public class Books {
 
 		this.upToDatePage += Credentials.PAGE_START.getInteger();
 		this.upToDatePage--;
-		this.upToDatePage = Math.min(this.upToDatePage, this.totalPages);
+		this.upToDatePage = Math.min(this.upToDatePage, Credentials.PAGE_END.getInteger());
 
 	}
 
