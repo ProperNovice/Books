@@ -2,7 +2,7 @@ package enums;
 
 public enum Credentials {
 
-	DAY_START(16), DAY_END(31), PAGE_START(1), PAGE_END(460), DAY_CURRENT(31);
+	DAY_START(16), DAY_END(31), PAGE_START(1), PAGE_END(460), DAY_CURRENT(16);
 
 	private int integer = -1;
 

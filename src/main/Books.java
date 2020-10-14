@@ -71,7 +71,7 @@ public class Books {
 		Logger.log("pages per day - " + this.pagesPerDay);
 		Logger.newLine();
 		Logger.log("current day - " + this.dayCurrent + "/" + this.totalDays);
-		Logger.log("up to date page - " + this.upToDatePage);
+		Logger.log("up to date page read - " + this.upToDatePage);
 
 	}
 
