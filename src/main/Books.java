@@ -43,7 +43,7 @@ public class Books {
 		this.pagesPerDay = (double) this.totalPages / this.totalDays;
 		this.pagesPerDay *= 10;
 
-		int pagesPerDayInt = (int) this.pagesPerDay;
+		int pagesPerDayInt = (int) Math.ceil(this.pagesPerDay);
 		this.pagesPerDay = (double) pagesPerDayInt;
 		this.pagesPerDay /= 10;
 
@@ -56,10 +56,11 @@ public class Books {
 	private void upToDatePage() {
 
 		double upToDatePageDouble = Math.ceil(this.pagesPerDay * this.dayCurrent);
+
 		this.upToDatePage = (int) upToDatePageDouble;
 
 		this.upToDatePage += Credentials.PAGE_START.getInteger();
-//		this.upToDatePage--;
+		this.upToDatePage--;
 		this.upToDatePage = Math.min(this.upToDatePage, Credentials.PAGE_END.getInteger());
 
 	}
