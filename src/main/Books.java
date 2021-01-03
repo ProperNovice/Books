@@ -50,7 +50,8 @@ public class Books {
 	}
 
 	private void dayCurrent() {
-		this.dayCurrent = Credentials.DAY_CURRENT.getInteger() - Credentials.DAY_START.getInteger() + 1;
+		this.dayCurrent = Credentials.DAY_CURRENT.getInteger() - Credentials.DAY_START.getInteger()
+				+ 1;
 	}
 
 	private void upToDatePage() {
